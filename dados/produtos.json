@@ -1,0 +1,10 @@
+[
+  {
+    "id": 1,
+    "descricao": "manga",
+    "preco": 22.0,
+    "estoque": 95,
+    "id_categoria": 1,
+    "imagem": "79ae281756ce4a26897a49f858933e5e.webp"
+  }
+]

@@ -5,5 +5,12 @@
     "email": "admin",
     "fone": "",
     "senha": "1234"
+  },
+  {
+    "id": 2,
+    "nome": "Ana",
+    "email": "cliente@teste.com",
+    "fone": "1234",
+    "senha": "1234"
   }
 ]
